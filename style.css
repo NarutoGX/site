@@ -1,0 +1,33 @@
+h1 {
+    color: darkblue;
+}
+h2 {
+    color: darkred;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: rgb(0, 0, 0);
+}
+b{
+    font-size: larger;
+}
+
+.column {
+  float: left;
+  width: 256px;
+  padding: 5px;
+}
+.image2 {
+    display: block;
+    width: 256px;
+}
+
+
+.image3 {
+    display: block;
+    margin-left: auto;
+    margin-right: 0;
+    width: 256px;
+}
